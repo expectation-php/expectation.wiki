@@ -2,7 +2,7 @@ Requirements
 --------------------
 * PHP >= 5.4
 
-installation that uses the composer
+Installation that uses the composer
 --------------------
 
 Please add the following items to **composer.json**.  
