@@ -82,7 +82,7 @@ return [
 Try to use the matcher
 --------------------------------
 
-You read the configuration file to try.
+You load the configuration file to try.
 
 ```php
 Expectation::configureWithFile('expectation.config.php');
