@@ -50,6 +50,11 @@ class StrictEqualMatcher extends AbstractMatcher
 Change the configuration file
 --------------------------------
 
+I'll add the load setting in the configuration file. 
+Do load the class directly, you can choose either to load from the namespace.
+
+### Load from namespace
+
 ```php
 <?php
 
@@ -61,7 +66,7 @@ return [
 ];
 ```
 
-or 
+### Load from class file
 
 ```php
 <?php
