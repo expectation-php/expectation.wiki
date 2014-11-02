@@ -77,6 +77,12 @@ return [
 Try to use the matcher
 --------------------------------
 
+You read the configuration file to try.
+
+```php
+Expectation::configureWithFile('expectation.config.php');
+```
+
 It is possible to make use of matcher as follows now.  
 **toEql** is the method name that you specified in the annotation.
 
