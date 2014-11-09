@@ -51,32 +51,17 @@ Change the configuration file
 --------------------------------
 
 I'll add the load setting in the configuration file. 
-Do load the class directly, you can choose either to load from the namespace.
 
-### Load from namespace
-
-```php
-<?php
-
-return [
-    'classes' => [],
-    'namespaces' => [
-        '\package\matcher' => __DIR__ . '/matcher/'
-    ]
-];
-```
-
-### Load from class file
-
-```php
-<?php
-
-return [
-    'classes' => [
-        '\package\matcher\StrictEqualMatcher'
-    ],
-    'namespaces' => []
-];
+```json
+{
+    "extra": {
+        "expectation": {
+            "namespaces": {
+                "\\package\\matcher": "src/matcher"
+            }
+        }
+    }
+}
 ```
 
 Try to use the matcher
@@ -85,7 +70,7 @@ Try to use the matcher
 You load the configuration file to try.
 
 ```php
-Expectation::configureWithFile('expectation.config.php');
+Expectation::configureWithFile('composer.json');
 ```
 
 It is possible to make use of matcher as follows now.  
