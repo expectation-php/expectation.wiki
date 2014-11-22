@@ -1,52 +1,52 @@
 ### Equal matching
 
-    expect('foo')->toEqual('foo'); //pass
-    expect(1)->toEqual(1); //pass
-    expect(new stdClass())->toEqual(new stdClass()); //fail
+    expectation\('foo')->toEqual('foo'); //pass
+    expectation\(1)->toEqual(1); //pass
+    expectation\(new stdClass())->toEqual(new stdClass()); //fail
 
-    expect(true)->toBeTrue();   //pass
-    expect(false)->toBeFalse();   //pass
-    expect(null)->toBeNull();   //pass
+    expectation\(true)->toBeTrue();   //pass
+    expectation\(false)->toBeFalse();   //pass
+    expectation\(null)->toBeNull();   //pass
 
 ### Type matching
 
-    expect('foo')->toBeA('string');
-    expect('foo')->toBeAn('string');
-    expect('true')->toBeString();
-    expect(1)->toBeInteger();
-    expect(1.1)->toBeFloat();
-    expect(1.1)->toBeDouble();
-    expect(true)->toBeBoolean();
+    expectation\('foo')->toBeA('string');
+    expectation\('foo')->toBeAn('string');
+    expectation\('true')->toBeString();
+    expectation\(1)->toBeInteger();
+    expectation\(1.1)->toBeFloat();
+    expectation\(1.1)->toBeDouble();
+    expectation\(true)->toBeBoolean();
 
 ### Exception matching
 
-    expect(function() {
+    expectation\(function() {
 	    throw new RuntimeException();
     })->toThrow('RuntimeException');
 
 ### Length matching
 
-    expect([1])->toHaveLength(1);
-    expect("a")->toHaveLength(1);
-    expect(new ArrayObject([1]))->toHaveLength(1);
+    expectation\([1])->toHaveLength(1);
+    expectation\("a")->toHaveLength(1);
+    expectation\(new ArrayObject([1]))->toHaveLength(1);
 
 ### Print matching
 
-    expect(function() {
+    expectation\(function() {
 	    echo 'foo';
     })->toPrint('foo'); //pass
 
 ### Inclusion matching
 
-	expect("barfoo")->toContain("foo");
-	expect("foo")->toContain(["foo", "fo"]);
-	expect(["bar", "foo"])->toContain("foo");
-	expect(["bar", "foo"])->toContain(["bar", "foo"]);
-	expect(["bar", "foo"])->toContain("bar", "foo");
-	expect(["foo" => "bar"])->toHaveKey("foo");
+	expectation\("barfoo")->toContain("foo");
+	expectation\("foo")->toContain(["foo", "fo"]);
+	expectation\(["bar", "foo"])->toContain("foo");
+	expectation\(["bar", "foo"])->toContain(["bar", "foo"]);
+	expectation\(["bar", "foo"])->toContain("bar", "foo");
+	expectation\(["foo" => "bar"])->toHaveKey("foo");
 
 ### Numeric matching
 
-	expect(4)->toBeGreaterThan(3);
-	expect(2)->toBeLessThan(3);
-	expect(2)->toBeWithin(1, 3);
+	expectation\(4)->toBeGreaterThan(3);
+	expectation\(2)->toBeLessThan(3);
+	expectation\(2)->toBeWithin(1, 3);
