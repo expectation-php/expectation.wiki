@@ -77,5 +77,5 @@ It is possible to make use of matcher as follows now.
 **toEql** is the method name that you specified in the annotation.
 
 ```php
-expect(true)->toEql(true);
+expectation\expect(true)->toEql(true);
 ```
