@@ -7,7 +7,7 @@ There is a need to set up to be able to use it.
 Use example is as follows.
 
 ```php
-expect(1)->toEqual(1);
-expect(true)->toBeTrue();
-expect(true)->toBeFalse();
+expectation\expect(1)->toEqual(1);
+expectation\expect(true)->toBeTrue();
+expectation\expect(true)->toBeFalse();
 ```
