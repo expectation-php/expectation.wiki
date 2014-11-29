@@ -11,7 +11,7 @@ Then please run the **composer install**.
 ```json
 {
     "require-dev": {
-        "expectation/expectation": "1.4.1"
+        "expectation/expectation": "1.4.2"
     }
 }
 ```
