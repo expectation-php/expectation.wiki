@@ -8,6 +8,6 @@ Use example is as follows.
 
 ```php
 expectation\expect(1)->toEqual(1);
-expectation\expect(true)->toBeTrue();
-expectation\expect(true)->toBeFalse();
+expectation\expect(true)->toBeTruthy();
+expectation\expect(true)->toBeFalsy();
 ```
